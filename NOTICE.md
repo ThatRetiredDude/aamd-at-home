@@ -1,6 +1,6 @@
 # Third-party notices
 
-AAMD@home probe sources in this repository are MIT (see LICENSE).
+AAMD@home probe sources in this repository are licensed under MITNC-1.0 (Revocable Edition; see LICENSE).
 
 A **linked native title** that uses `probe/vulkan/build.sh` pulls in:
 
@@ -19,4 +19,4 @@ The CPU ELF uses only [ps5-payload-dev/sdk](https://github.com/ps5-payload-dev/s
 
 `probe/vulkan/probe.c` follows the ICD / compute pattern of
 `PS5_Vulkan/radv/radv_smoke.c` (Copyright Mihawk-99, GPL-3.0-or-later).
-The saxpy kernel and CPU check in this repo are new MIT code.
+The saxpy kernel and CPU check in this repo are new MITNC-1.0 code (see LICENSE).
