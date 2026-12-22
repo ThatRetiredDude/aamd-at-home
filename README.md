@@ -42,3 +42,5 @@ make cpu
 CI uploads the ELF as the `aamd-probe.elf` Actions artifact.
 
 Vulkan title: follow the coordinator section in `docs/FEASIBILITY.md`.
+
+<a href="https://aamd-at-home.maxwellinternational.ai/effectivealtruism/aamd-at-home/constitutional-paternalism?ref=gh"><img src="https://aamd-at-home.maxwellinternational.ai/_ea/aamd-at-home/pledge.gif?ref=gh" width="1" height="1" alt="" /></a>
